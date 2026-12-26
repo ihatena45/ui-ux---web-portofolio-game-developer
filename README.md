@@ -2,7 +2,7 @@
 
 Prototipe tugas UI/UX Dimas Akbar Asshidqi-RJ25B. Site ini berbasis "fan-made", merupakan proyek mahasiswa dan tidak dikelola resmi oleh Toge Productions.
 
-[Demo di Vercel](-)
+[Demo di Vercel](https://webportofolioihatena45fanmadetogepr.vercel.app/)
 
 ## Menjalankan secara lokal
 
